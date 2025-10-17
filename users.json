@@ -1,0 +1,16 @@
+[
+  {
+    "username": "samuel",
+    "password": "rahasia123",
+    "role": "user",
+    "expiresAt": 1735689600000,  // timestamp ms atau null untuk permanent
+    "createdAt": 1700000000000
+  },
+  {
+    "username": "reseller1",
+    "password": "passres",
+    "role": "reseller",
+    "expiresAt": null,
+    "createdAt": 1700001000000
+  }
+]
